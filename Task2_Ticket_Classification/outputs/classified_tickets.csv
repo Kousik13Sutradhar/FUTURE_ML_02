@@ -1,0 +1,16 @@
+ticket_id,description,category,cleaned_description,priority,predicted_category
+1,My payment was charged twice for the same order. Please refund.,billing,payment charged twice order please refund,high,technical
+2,I can't log into my account. It says invalid password.,technical,cant log account say invalid password,high,technical
+3,When will my order #12345 be delivered?,shipping,order delivered,medium,shipping
+4,The app crashes every time I try to upload a photo.,technical,app crash every time try upload photo,high,technical
+5,I want to cancel my subscription immediately.,billing,want cancel subscription immediately,high,billing
+6,Product arrived damaged. Need replacement.,returns,product arrived damaged need replacement,high,technical
+7,How do I change my email address?,account,change email address,medium,account
+8,My package shows delivered but I never received it.,shipping,package show delivered never received,medium,shipping
+9,The website is very slow today.,technical,website slow today,high,technical
+10,I was charged after canceling my trial.,billing,charged canceling trial,high,technical
+11,Can I get a discount code for my next purchase?,general,get discount code next purchase,low,general
+12,The instruction manual is missing from my product.,returns,instruction manual missing product,high,technical
+13,Reset my password link not working.,technical,reset password link working,high,technical
+14,Wrong item sent to my address.,returns,wrong item sent address,high,technical
+15,Update my shipping address for upcoming order.,account,update shipping address upcoming order,medium,account
